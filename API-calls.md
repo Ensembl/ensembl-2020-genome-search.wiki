@@ -136,3 +136,44 @@
 }
 ]
 }`
+
+**Alternative assemblies**
+----
+  Returns list of alternative assemblies available for a given assembly of a species. For example, it returns GRCh37 assembly info when searched for an alternative assembly of GRCh38.
+
+* **URL**
+
+  /api/alternative_assemblies/
+
+* **Method:**
+
+  `GET`
+  
+*  **Query Params**
+
+   **Required:**
+ 
+   `genome_id=<string>`
+
+   **Optional:**
+ 
+   None
+
+* **Sample Call:**
+
+  /api/alternative_assemblies?genome_id=homo_sapiens_GCA_000001405_27
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{
+"alternative_assemblies": [
+{
+"assembly_name": "GRCh37.p13",
+"genome_id": "homo_sapiens_GCA_000001405_14"
+}
+]
+}`
+
+
+
