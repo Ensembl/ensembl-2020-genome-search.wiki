@@ -76,3 +76,63 @@
 ],
 "total_hits": 37
 }`
+
+**Popular species**
+----
+  Returns a list of popular genomes in the order of their popularity.
+
+* **URL**
+
+  /api/popular_genomes/
+
+* **Method:**
+
+  `GET`
+  
+*  **Query Params**
+
+   **Required:**
+ 
+   None
+
+   **Optional:**
+ 
+   None
+
+* **Sample Call:**
+
+  /api/popular_genomes/
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{
+"popular_species": [
+{
+"assembly_name": "GRCh38.p12",
+"common_name": "Human",
+"division_ids": [
+"EnsemblVertebrates"
+],
+"genome_id": "homo_sapiens_GCA_000001405_27",
+"image": "http://193.62.55.91:30414/static/genome_images/homo_sapiens_GCA_000001405_27.svg",
+"is_available": true,
+"popular_order": 0,
+"reference_genome_id": null,
+"scientific_name": "Homo sapiens"
+},
+{
+"assembly_name": "GRCm38.p6",
+"common_name": "Mouse",
+"division_ids": [
+"EnsemblVertebrates"
+],
+"genome_id": "mus_musculus_GCA_000001635_8",
+"image": "http://193.62.55.91:30414/static/genome_images/mus_musculus_GCA_000001635_8.svg",
+"is_available": false,
+"popular_order": 1,
+"reference_genome_id": "mus_musculus",
+"scientific_name": "Mus musculus"
+}
+]
+}`
