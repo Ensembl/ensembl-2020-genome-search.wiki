@@ -1,4 +1,4 @@
-**Genome Search**
+**Genome search**
 ----
   The Genome search endpoint is used to search for genomes with their common name/scientific name/assembly name matching a given string.
 
@@ -175,5 +175,80 @@
 ]
 }`
 
+**Genome information**
+----
+  Returns all the information available for a particular genome(s). The response includes information about its assembly, alternative assemblies(if any), its different names(common name/scientific name for now), Ensembl division it belongs to, example features(gene and region for now) of this genome, etc.
 
+* **URL**
 
+  /api/genome/info
+
+* **Method:**
+
+  `GET`
+  
+*  **Query Params**
+
+   **Required:**
+ 
+   `genome_id=<list>` 
+
+   **Optional:**
+ 
+   None
+
+* **Sample Call:**
+
+  /api/genome/info?genome_id=triticum_aestivum_GCA_900519105_1&genome_id=homo_sapiens_GCA_000001405_27
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{
+"genome_info": [
+{
+"alternative_assemblies": null,
+"assembly_accession": "GCA_900519105.1",
+"assembly_name": "IWGSC",
+"common_name": "Triticum aestivum",
+"division": [
+"EnsemblPlants"
+],
+"example_objects": [
+"triticum_aestivum_GCA_900519105_1:gene:TraesCS3D02G273600",
+"triticum_aestivum_GCA_900519105_1:region:3D:2585940-2634711"
+],
+"genome_id": "triticum_aestivum_GCA_900519105_1",
+"is_available": true,
+"is_popular": true,
+"is_strain": true,
+"popular_order": 2,
+"production_name": "triticum_aestivum",
+"reference_genome_id": "triticum_aestivum",
+"scientific_name": "Triticum aestivum"
+},
+{
+"alternative_assemblies": [
+"homo_sapiens_GCA_000001405_14"
+],
+"assembly_accession": "GCA_000001405.27",
+"assembly_name": "GRCh38.p12",
+"common_name": "Human",
+"division": [
+"EnsemblVertebrates"
+],
+"example_objects": [
+"homo_sapiens_GCA_000001405_27:gene:ENSG00000139618",
+"homo_sapiens_GCA_000001405_27:region:17:63992802-64038237"
+],
+"genome_id": "homo_sapiens_GCA_000001405_27",
+"is_available": true,
+"is_popular": true,
+"is_strain": false,
+"popular_order": 0,
+"production_name": "homo_sapiens",
+"reference_genome_id": null,
+"scientific_name": "Homo sapiens"
+}
+]
+}`
