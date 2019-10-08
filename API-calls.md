@@ -252,3 +252,210 @@
 }
 ]
 }`
+
+**Karyotype**
+----
+  Returns ordered list of karyotype
+
+* **URL**
+
+  /api/genome/karyotype
+
+* **Method:**
+
+  `GET`
+  
+*  **Query Params**
+
+   **Required:**
+ 
+   `genome_id=<string>` 
+
+   **Optional:**
+ 
+   None
+
+* **Sample Call:**
+
+/api/genome/karyotype?genome_id=homo_sapiens_GCA_000001405_14
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `[
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 248956422, 
+    "name": "1", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 242193529, 
+    "name": "2", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 198295559, 
+    "name": "3", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 190214555, 
+    "name": "4", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 181538259, 
+    "name": "5", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 170805979, 
+    "name": "6", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 159345973, 
+    "name": "7", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 145138636, 
+    "name": "8", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 138394717, 
+    "name": "9", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 133797422, 
+    "name": "10", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 135086622, 
+    "name": "11", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 133275309, 
+    "name": "12", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 114364328, 
+    "name": "13", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 107043718, 
+    "name": "14", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 101991189, 
+    "name": "15", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 90338345, 
+    "name": "16", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 83257441, 
+    "name": "17", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 80373285, 
+    "name": "18", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 58617616, 
+    "name": "19", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 64444167, 
+    "name": "20", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 46709983, 
+    "name": "21", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 50818468, 
+    "name": "22", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 156040895, 
+    "name": "X", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 57227415, 
+    "name": "Y", 
+    "type": "chromosome"
+  }, 
+  {
+    "is_chromosome": true, 
+    "is_circular": false, 
+    "length": 16569, 
+    "name": "MT", 
+    "type": "chromosome"
+  }
+]`
