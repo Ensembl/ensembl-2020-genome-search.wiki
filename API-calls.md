@@ -477,6 +477,7 @@
    **Required:**
  
    `genome_id=<string>`
+   
    `region=<string>`
 
    **Optional:**
