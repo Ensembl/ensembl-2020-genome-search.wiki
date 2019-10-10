@@ -459,3 +459,65 @@
     "type": "chromosome"
   }
 ]`
+
+**Karyotype**
+----
+  Returns ordered list of karyotype
+
+* **URL**
+
+  /api/genome/region/validate
+
+* **Method:**
+
+  `GET`
+  
+*  **Query Params**
+
+   **Required:**
+ 
+   `genome_id=<string>`
+   `region=<string>`
+
+   **Optional:**
+ 
+   None
+
+* **Sample Call:**
+/api/genome/region/validate?genome_id=homo_sapiens_GCA_000001405_27&region=chromosome%201:123-26365343
+/api/genome/region/validate?genome_id=homo_sapiens_GCA_000001405_27&region=1:123-26365343
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+`{
+  "end": {
+    "error_code": null, 
+    "error_message": null, 
+    "is_valid": true, 
+    "value": 26365343
+  }, 
+  "genome_id": {
+    "error_code": null, 
+    "error_message": null, 
+    "is_valid": true, 
+    "value": "homo_sapiens_GCA_000001405_27"
+  }, 
+  "is_parseable": true, 
+  "region": {
+    "error_code": null, 
+    "error_message": null, 
+    "is_valid": true, 
+    "region_code": "chromosome", 
+    "region_name": "1"
+  }, 
+  "region_id": "homo_sapiens_GCA_000001405_27:region:1:123-26365343", 
+  "start": {
+    "error_code": null, 
+    "error_message": null, 
+    "is_valid": true, 
+    "value": 123
+  }
+}
+`
