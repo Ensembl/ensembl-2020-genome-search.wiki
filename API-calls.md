@@ -460,9 +460,9 @@
   }
 ]`
 
-**Karyotype**
+**Validate Region**
 ----
-  Returns ordered list of karyotype
+  Checks validity of region for given genome. Returns region_id for the region if it's valid. Also returns genome_id, start, end, region validity.
 
 * **URL**
 
